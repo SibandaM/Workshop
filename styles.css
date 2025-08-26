@@ -1,0 +1,158 @@
+/* styles.css */
+
+/* Apply a modern font across the site */
+body {
+  font-family: 'Lato', 'Helvetica Neue', Arial, sans-serif;
+  color: #2c3e50;
+}
+
+/* Centered content blocks */
+.center-text {
+  text-align: center;
+  margin: 20px auto;
+  max-width: 800px;
+  font-size: 1.2em;
+  line-height: 1.6em;
+}
+
+/* Headings look bolder & cleaner */
+h2, h3 {
+  text-align: center;
+  font-weight: 600;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+/* Buttons more rounded */
+.btn {
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-size: 1.1em;
+}
+/* Center all custom text both horizontally and vertically */
+.center-text {
+  text-align: center;       /* center horizontally */
+  margin: 0 auto;           /* auto left/right margins */
+  max-width: 800px;         /* optional: limit line width */
+  font-size: 1.2em;         
+  line-height: 1.6em;
+  padding-top: 100px;       /* pushes text down from top */
+}
+
+/* Optional: make the whole block vertically centered in row */
+.center-vertical {
+  display: flex;
+  justify-content: center;  /* horizontal center */
+  align-items: center;      /* vertical center */
+  height: 100%;             /* take full row height */
+  
+}
+
+/* Background Gradient */
+body {
+  background: linear-gradient(135deg, #1e0033, #0a0f2c, #2c003e);
+  color: #e0e0e0;
+  font-family: "Poppins", "Segoe UI", sans-serif;
+}
+
+/* Headings with neon glow */
+h1, h2, h3 {
+  color: #00e5ff;
+  text-shadow: 0 0 10px rgba(0,229,255,0.8),
+               0 0 20px rgba(0,229,255,0.6);
+  font-weight: 600;
+}
+
+/* Center text */
+.center-text {
+  text-align: center;
+  font-size: 20px;
+  line-height: 1.8;
+}
+
+/* Neon buttons */
+.btn-primary {
+  background: linear-gradient(90deg, #00e5ff, #00ffb3);
+  border: none;
+  color: black;
+  font-weight: bold;
+  border-radius: 30px;
+  padding: 12px 30px;
+}
+
+.btn-success {
+  background: linear-gradient(90deg, #ff007f, #ff00ff);
+  border: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 30px;
+  padding: 12px 30px;
+}
+/* Background */
+body {
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: #f0f0f0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(90deg, #1a1a2e, #16213e, #0f3460) !important;
+  border-bottom: 2px solid #ff00ff;
+}
+.navbar-brand, .navbar-nav .nav-link {
+  color: #f0f0f0 !important;
+  font-weight: bold;
+}
+.navbar-nav .nav-link:hover {
+  color: #00f7ff !important;
+  text-shadow: 0 0 8px #00f7ff;
+}
+
+/* Section text */
+.center-text {
+  text-align: center;
+  max-width: 800px;
+  margin: auto;
+  padding: 40px;
+}
+.center-text h1, .center-text h2 {
+  font-weight: bold;
+  color: #00f7ff;
+  text-shadow: 0 0 10px #00f7ff;
+}
+.center-text p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #f0f0f0;
+}
+
+/* Lists */
+.center-text ul {
+  list-style-type: none;
+  padding: 0;
+}
+.center-text li {
+  margin: 10px 0;
+  font-size: 18px;
+  color: #ffb3ff;
+}
+
+/* Buttons */
+.neon-button {
+  background: linear-gradient(45deg, #ff00ff, #00f7ff);
+  color: #fff;
+  border: none;
+  padding: 15px 30px;
+  font-size: 18px;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 0 15px #00f7ff, 0 0 30px #ff00ff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.neon-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #00f7ff, 0 0 40px #ff00ff;
+}
+
+

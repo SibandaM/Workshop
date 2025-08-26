@@ -1,0 +1,142 @@
+---
+title: "Workshop on Data Biases"
+output: 
+  flexdashboard::flex_dashboard:
+    orientation: rows
+    vertical_layout: fill
+    theme: darkly
+    css: styles.css
+runtime: shiny
+---
+
+```{r setup, include=FALSE}
+# Install required packages if not already installed
+packages <- c("flexdashboard", "shiny", "DT", "plotly", "dplyr")
+for(p in packages){
+  if(!require(p, character.only = TRUE)) install.packages(p)
+}
+
+# Load libraries
+library(flexdashboard)
+library(shiny)
+library(DT)
+library(plotly)
+library(dplyr)
+
+```
+
+# 🏠 Home Page {#home-page}
+
+<div class="center-text">
+  <div class="center-text">
+### Welcome to the Workshop on Data Biases  
+**Date:** 15 September 2025  
+**Venue:** University Hall + Online  
+This workshop will explore how biases affect data science, and how we can detect 
+and mitigate them.  
+In this workshop, participants will learn to recognize how sampling, labeling,
+and algorithmic biases can distort analysis. We will also show real-life examples
+and discuss ethical considerations in data-driven decisions.  
+[Register Here](https://example.com/register){.btn .btn-primary .btn-lg}
+</div>
+</div>
+
+# ℹ️ About the Workshop {#about-workshop}
+<div class="center-vertical">
+ <div class="center-text">
+ 
+### About the Workshop  
+This hands-on workshop will cover:  
+- Understanding types of data bias (sampling, labeling, algorithmic)  
+- Practical exercises using R & R-Shiny  
+- Real-world case studies and discussions  
+**Audience:** Students, Faculty, and General Public  
+
+**Why attend:**  
+Learning to detect bias will help participants make better decisions, 
+ensure fairness in algorithms, and understand the real-world impact of biased data.
+
+</div>
+</div>
+
+# 📅 Program {#program}
+
+<div class="center-vertical">
+  <div class="center-text">
+### Workshop Schedule  
+- **09:00** – Opening – Welcome & Introduction  
+- **09:30** – Session 1 – Understanding Data Bias  
+- **10:15** – Activity – Spot the Bias in a Dataset  
+- **11:00** – Break ☕  
+- **11:15** – Session 2 – Hands-on with R & Shiny  
+- **12:30** – Panel Discussion – Data Ethics Across Disciplines  
+- **13:00** – Closing Remarks  
+Participants will get a mix of theory, practical exercises, and discussion to 
+deepen their understanding of data biases.
+</div>
+</div>
+
+# 👩‍🏫 Speakers {#speakers}
+<div class="center-vertical">
+ <div class="center-text">
+### Our Speakers  
+<div class="row">
+<div class="col-md-4">
+<img src="speaker1.jpeg" class="img-circle" width="100%">
+<h4>Dr. A. Smith</h4>
+<p><b>Expert in Data Ethics</b></p>
+<p>Dr. Smith researches algorithmic fairness and ethical AI implementations.</p>
+</div>
+<div class="col-md-4">
+<img src="speaker2.jpeg" class="img-circle" width="100%">
+<h4>Prof. B. Jones</h4>
+<p><b>Lecturer in Computer Science</b></p>
+<p>Prof. Jones focuses on data science education and responsible analytics practices.</p>
+</div>
+<div class="col-md-4">
+<img src="speaker3.jpeg" class="img-circle" width="100%">
+<h4>Prof. B. Jones</h4>
+<p><b>Lecturer in Computer Science</b></p>
+<p>Prof. Jones focuses on data science education and responsible analytics practices.</p>
+</div>
+</div>
+</div>
+</div>
+
+
+# 📝 Registration {#register}
+
+<div class="center-vertical">
+ <div class="center-text">
+### Register for the Workshop  
+[Google Form Registration](https://docs.google.com/forms/d/e/1FAIpQLSfviyVE4p8sfTCi9GEfiC_VxnX6oAUIS9McIseZ76RysklEJg/viewform?usp=header){.btn .btn-success .btn-lg}  
+Registration is **free** for students and faculty. Limited seats available for 
+in-person attendance.
+
+</div>
+</div>
+
+# 📊 Resources / Interactive Data Example {#resources}
+
+
+### Explore Sample Biased Dataset  
+This interactive table demonstrates a small dataset where gender might influence 
+observed outcomes. Participants can explore, filter, and sort the data to spot 
+patterns and potential biases.
+
+
+```{r}
+# Example dataset
+data <- data.frame(
+  Name = c("Alice", "Bob", "Charlie", "Diana"),
+  Gender = c("F", "M", "M", "F"),
+  Score = c(88, 92, 70, 95)
+)
+
+# Interactive table
+DT::datatable(data, options = list(pageLength = 5, searching = TRUE))
+
+```
+
+
+
